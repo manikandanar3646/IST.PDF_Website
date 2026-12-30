@@ -1,7 +1,0 @@
-import React from 'react';
-import { Link, useParams } from 'react-router-dom';
-export default function InfoPage() {
- const {page}=useParams();
- const content = page==='privacy' ? ['Your documents stay yours.','Privacy and file handling','This page is a frontend placeholder for the service owner’s approved privacy policy. The backend team should confirm temporary storage, retention, deletion timing, encryption and access practices before publishing definitive claims.'] : page==='status' ? ['Conversion engine status','A clear view of what is ready.','This page is reserved for live conversion engine availability supplied by the backend. No engine status is fabricated in this frontend.'] : ['A little more about IST','Technology that makes everyday work simpler.','IST PDF Studio brings practical PDF utilities together in one focused workspace. Replace this text with the company-approved About content.'];
- return <div className="inner-page"><section className="inner-hero"><div className="wrap"><span className="eyebrow">IST PDF STUDIO</span><h1>{content[0]}</h1><p>{content[2]}</p><Link className="button button-dark" to="/tools">Explore tools</Link></div></section><div className="wrap info-content"><h2>{content[1]}</h2><p>{content[2]}</p><p className="inline-note">Content placeholder — confirm final wording with the company before launch.</p></div></div>;
-}
