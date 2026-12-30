@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IST PDF Studio — Frontend
 
 A React + Vite frontend recreation for IST PDF Studio. This project contains UI only; PDF processing and server-side operations are intentionally not implemented.
@@ -30,3 +31,9 @@ API integration points are isolated in `src/services/api.js`. Replace the placeh
 - File selection/drop zone UI
 - FAQ accordion, mobile navigation, category filters
 - Privacy, about and conversion engine status pages
+=======
+# IST PDF Studio frontend
+Run: `npm install`, then `npm run dev`. Build: `npm run build` (the host must serve index.html for /tools and /tool/*).
+Logo: add `public/assets/logo/ist-logo.png`. images/, icons/ and illustrations/ are empty for your artwork.
+Integration: implement `submitTool` in `src/api.js`; verify option names and accepted file types in `src/data.js`.
+>>>>>>> b1bfe61 (Initial commit)
